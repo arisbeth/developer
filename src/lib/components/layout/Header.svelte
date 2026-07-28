@@ -106,7 +106,7 @@
 	class:peekaboo-hidden={isHidden && !mobileOpen}
 	class:scrolled={isScrolled}
 >
-	<div class="nav-wrapper">
+	<div class="nav-wrapper" class:glass-surface={!(isHidden && !mobileOpen)}>
 		<!-- Desktop navigation -->
 
 		<nav class="desktop-nav" aria-label="Primary navigation">
@@ -151,7 +151,7 @@
 
 <!-- Mobile overlay -->
 
-<div class="mobile-overlay" class:open={mobileOpen} onclick={closeMenu}>
+<div class="mobile-overlay glass-overlay" class:open={mobileOpen} onclick={closeMenu}>
 	<nav
 		id="mobile-navigation"
 		class="mobile-nav"
@@ -186,13 +186,14 @@
 		justify-content: center;
 		pointer-events: none;
 		padding: 1rem;
-		transition: padding 0.35s ease;
+		transition:
+			padding 0.35s ease,
+			background 0.5s ease;
 	}
 
 	.site-header.scrolled {
 		padding: 0;
 	}
-
 	.nav-wrapper {
 		pointer-events: auto;
 
@@ -204,37 +205,13 @@
 
 		padding: 0.9rem 1.4rem;
 
-		/* border-radius: 999px; */
-
 		transform-origin: center;
 
 		transition:
-			background 0.35s ease,
 			border-color 0.35s ease,
 			box-shadow 0.35s ease,
 			transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
-			opacity 0.35s ease,
-			backdrop-filter 0.35s ease;
-
-		mix-blend-mode: difference;
-	}
-
-	/* ==========================================================
-   SCROLLED
-========================================================== */
-
-	.site-header.scrolled .nav-wrapper {
-		background: rgba(16, 16, 16, 0.55);
-
-		backdrop-filter: blur(8px);
-
-		-webkit-backdrop-filter: blur(8px);
-
-		/* border: 1px solid rgba(255, 255, 255, 0.08); */
-
-		box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
-
-		mix-blend-mode: normal;
+			opacity 0.35s ease;
 	}
 
 	/* ==========================================================
@@ -243,13 +220,11 @@
 
 	.peekaboo-hidden .nav-wrapper {
 		opacity: 0;
-
 		transform: translateY(-28px) scale(0.92);
 	}
 
 	.site-header:not(.peekaboo-hidden) .nav-wrapper {
 		opacity: 1;
-
 		transform: translateY(0) scale(1);
 	}
 
@@ -416,9 +391,7 @@
 
 		pointer-events: none;
 
-		transition:
-			opacity 0.45s ease,
-			backdrop-filter 0.45s ease;
+		transition: opacity 0.45s ease;
 
 		z-index: 90;
 	}
@@ -426,14 +399,6 @@
 	.mobile-overlay.open {
 		opacity: 1;
 		pointer-events: auto;
-
-		background:
-			linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0)),
-			rgba(8, 8, 8, 0.74);
-
-		backdrop-filter: blur(28px);
-
-		-webkit-backdrop-filter: blur(28px);
 	}
 
 	/* ==========================================================
@@ -602,7 +567,7 @@
 ========================================================== */
 
 	.nav-wrapper {
-		will-change: transform, opacity, backdrop-filter;
+		will-change: transform, opacity;
 	}
 
 	.mobile-overlay {

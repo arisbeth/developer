@@ -42,3 +42,30 @@ input,
 textarea {
 	font-family: inherit;
 }
+
+/* Backdrop blur with opaque fallback for browsers/devices without support */
+.glass-surface {
+	background: rgba(0, 0, 0, 0.88);
+	transform: translateZ(0);
+}
+
+.glass-overlay {
+	background: rgba(8, 8, 8, 0.94);
+	transform: translateZ(0);
+}
+
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+	.glass-surface {
+		background: rgba(0, 0, 0, 0.65);
+		-webkit-backdrop-filter: blur(28px);
+		backdrop-filter: blur(28px);
+	}
+
+	.glass-overlay {
+		background:
+			linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0)),
+			rgba(8, 8, 8, 0.74);
+		-webkit-backdrop-filter: blur(28px);
+		backdrop-filter: blur(28px);
+	}
+}

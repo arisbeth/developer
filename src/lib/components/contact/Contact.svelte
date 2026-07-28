@@ -25,14 +25,14 @@
 			href: 'https://www.linkedin.com/in/arisbeth-hernandez',
 			path: 'M4.8 8.3v10.2M4.8 5.5v.1M9.2 18.5v-6.1c0-2.5 1.4-4.1 3.6-4.1 2 0 3.3 1.4 3.3 4.1v6.1M9.2 8.6v9.9'
 		},
-		{
+		/* 		{
 			label: 'Instagram',
 			href: 'https://www.instagram.com/artstaris',
 			path: 'M7.2 3.8h5.6a3.4 3.4 0 0 1 3.4 3.4v5.6a3.4 3.4 0 0 1-3.4 3.4H7.2a3.4 3.4 0 0 1-3.4-3.4V7.2a3.4 3.4 0 0 1 3.4-3.4Zm2.8 3.7a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Zm4-1.1h.1'
-		},
+		}, */
 		{
 			label: 'Curriculum Vitae',
-			href: '/Arisbeth_CV.pdf',
+			href: '/Arisbeth_CV_EN.pdf',
 			path: 'M6 2.5h6l4 4v11H6Zm6 0v4h4M8.5 10.5h5M8.5 13h5M8.5 15.5h3'
 		}
 	];
