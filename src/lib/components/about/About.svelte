@@ -31,9 +31,9 @@
 
 <div class="terminal-band">
 	<p use:reveal={{ delay: 120 }}>
-		I specialize in turning complex problems into beautiful, intuitive and highly functional and
-		accessible web applications. Whether it's crafting front-end interfaces or engineering robust
-		back-end systems, I love every part of the development lifecycle.
+		My work is to turn complex problems into intuitive and highly functional and accessible web
+		applications. Whether it's crafting front-end interfaces or engineering robust back-end systems,
+		I love every part of the development lifecycle.
 	</p>
 </div>
 
