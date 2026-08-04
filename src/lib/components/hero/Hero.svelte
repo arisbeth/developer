@@ -37,15 +37,6 @@
 		text-transform: uppercase;
 		margin-bottom: clamp(0.9rem, 2.5vw, 1.25rem);
 	}
-	.eyebrow > span {
-		text-transform: lowercase;
-		letter-spacing: 0;
-	}
-
-	.eyebrow + .eyebrow {
-		margin-bottom: clamp(1.8rem, 5vw, 3.4rem);
-		letter-spacing: 0.25em;
-	}
 
 	h1 {
 		display: flex;
