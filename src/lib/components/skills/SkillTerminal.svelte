@@ -4,19 +4,48 @@
 	const groups = [
 		{
 			title: 'Frontend',
-			items: ['Svelte', 'SvelteKit', 'JavaScript', 'HTML5', 'CSS3', 'Tailwind CSS', 'Responsive Design']
+			items: [
+				'JavaScript (ES6+)',
+				'TypeScript',
+				'Svelte',
+				'SvelteKit',
+				'HTML5',
+				'CSS3',
+				'Tailwind CSS'
+			]
 		},
 		{
-			title: 'CMS & Integration',
-			items: ['Craft CMS', 'WordPress', 'Headless CMS', 'Twig', 'GraphQL', 'Shopify']
+			title: 'CMS & Templating',
+			items: ['WordPress', 'Craft CMS', 'ACF PRO', 'Headless CMS', 'Custom CMS Integration']
 		},
 		{
-			title: 'Workflow & Tools',
-			items: ['Git', 'Docker', 'DDEV', 'Vite', 'npm', 'Deployment workflows']
+			title: 'Interface',
+			items: [
+				'Design Systems',
+				'Wireframes',
+				'Prototyping',
+				'Responsive Interfaces',
+				'Accessibility Guidelines (WCAG)'
+			]
 		},
 		{
-			title: 'Design & UI',
-			items: ['Figma', 'Adobe XD', 'Sketch', 'Zeplin', 'Wireframes', 'Accessibility']
+			title: 'Design Tools',
+			items: ['Figma', 'Adobe XD', 'Ilustrator', 'Photoshop', 'Sketch', 'Zeplin']
+		},
+		{
+			title: 'Workflow',
+			items: [
+				'Git',
+				'GitHub',
+				'Vite',
+				'npm',
+				'Docker',
+				'DDEV',
+				'OrbStack',
+				'Vercel',
+				'CI/CD',
+				'Browser DevTools'
+			]
 		}
 	];
 </script>
