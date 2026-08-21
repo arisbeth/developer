@@ -2,13 +2,8 @@
 	import ProjectCard from '$lib/components/projects/ProjectCard.svelte';
 	import ColorSwatch from '$lib/components/style-guide/ColorSwatch.svelte';
 	import GuideSection from '$lib/components/style-guide/GuideSection.svelte';
-	import {
-		colorGroups,
-		components,
-		motion,
-		typography,
-		utilities
-	} from '$lib/tokens/design';
+	import { colorGroups, components, motion, typography, utilities } from '$lib/tokens/design';
+	import favicon from '$lib/assets/favicon.svg';
 
 	const navItems = [
 		{ label: 'Overview', href: '#overview' },
@@ -69,6 +64,14 @@
 			<a class="back-link" href="/">← portfolio</a>
 			<p class="guide-kicker">Design system</p>
 			<h1>Style Guide</h1>
+
+			<img
+				src={favicon}
+				class="float-right -mt-10 rounded-full outline-none border-[#707278] border-5"
+				alt="Arisbeth logo"
+				width="120"
+				height="120"
+			/>
 		</div>
 	</header>
 
@@ -388,7 +391,10 @@
 					<li>Icon-only links include <code>aria-label</code></li>
 					<li>Mobile menu traps scroll and closes on Escape</li>
 					<li><code>prefers-reduced-motion</code> disables transitions in Header and hero</li>
-					<li>Project images use descriptive <code>alt</code> text; decorative images use <code>aria-hidden</code></li>
+					<li>
+						Project images use descriptive <code>alt</code> text; decorative images use
+						<code>aria-hidden</code>
+					</li>
 				</ul>
 
 				<div class="demo-block">
@@ -813,8 +819,7 @@
 	.glass-demo {
 		display: grid;
 		gap: 1rem;
-		background:
-			linear-gradient(135deg, #00b7a7 0%, #f5a7d7 45%, #050505 100%);
+		background: linear-gradient(135deg, #00b7a7 0%, #f5a7d7 45%, #050505 100%);
 		padding: 1.5rem;
 	}
 
