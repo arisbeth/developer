@@ -10,6 +10,49 @@
 	--accent-cyan: #22d3ee;
 
 	--container: 1440px;
+
+	/* Surfaces */
+	--surface-dark: #050505;
+	--surface-light: #f8f8f6;
+	--surface-elevated: #24252b;
+	--surface-card: #16171d;
+	--surface-terminal: #25262c;
+
+	/* Text */
+	--text-primary-dark: #f7f7f7;
+	--text-primary-light: #26272c;
+	--text-muted: #bdbdbd;
+	--text-muted-light: #707278;
+
+	/* Accents */
+	--accent-pink: #f5a7d7;
+	--accent-pink-bright: #f8a8df;
+	--accent-pink-soft: #f0a5d8;
+	--accent-teal: #00b7a7;
+	--accent-green: #00b76b;
+	--accent-green-soft: #00a990;
+
+	/* Feedback & chrome */
+	--color-error: #a33b61;
+	--color-success: #008a60;
+	--border-subtle: #707278;
+	--shadow-button: #d5d5d2;
+	--focus-ring: #f8a8df;
+	--focus-input: #00b7a7;
+
+	/* Typography */
+	--font-family: 'Andale Mono', monospace, Inter, system-ui, sans-serif;
+
+	/* Motion */
+	--ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+	--ease-soft: cubic-bezier(0.2, 0.8, 0.2, 1);
+	--duration-fast: 160ms;
+	--duration-normal: 180ms;
+	--duration-slow: 450ms;
+
+	/* Spacing */
+	--space-section-y: clamp(4rem, 9vw, 7rem);
+	--space-inline: clamp(1.25rem, 4vw, 3rem);
 }
 
 html {
@@ -26,14 +69,14 @@ body {
 	background: var(--background);
 	color: var(--foreground);
 
-	font-family: 'Andale Mono', monospace, Inter, system-ui, sans-serif;
+	font-family: var(--font-family);
 
 	text-rendering: optimizeLegibility;
 	-webkit-font-smoothing: antialiased;
 }
 
 ::selection {
-	background: #f5a7d7;
+	background: var(--accent-pink);
 	color: #050505;
 }
 
