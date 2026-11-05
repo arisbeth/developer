@@ -7,6 +7,7 @@
 	import image_5 from '$lib/assets/projects/image_5.jpg';
 	import image_6 from '$lib/assets/projects/image_6.jpg';
 	import image_7 from '$lib/assets/projects/image_7.jpg';
+	import { uxCaseStudies } from '$lib/data/ux-case-studies';
 	import ProjectCard from './ProjectCard.svelte';
 
 	const projects = [
@@ -63,32 +64,60 @@
 </script>
 
 <div class="work" use:reveal>
-	<h2>>_ Projects</h2>
+	<div class="inner">
+		<h2>>_ Web Development Projects</h2>
 
-	<div class="rail" aria-label="Portfolio projects" use:reveal={{ delay: 120 }}>
-		{#each projects as project}
-			<ProjectCard {...project} />
-		{/each}
+		<div class="rail" aria-label="Web development projects" use:reveal={{ delay: 120 }}>
+			{#each projects as project}
+				<ProjectCard {...project} />
+			{/each}
+		</div>
+
+		<p class="caption">
+			Development of CMS-based websites <br />
+			<!-- Crafting responsive, accessible, and engaging web experiences. --> CTTO ©
+			<a
+				class="black-magic"
+				href="https://heyblackmagic.com"
+				target="_blank"
+				rel="noopener noreferrer">Black Magic</a
+			>
+		</p>
 	</div>
 
-	<p class="caption">
-		Crafting responsive, accessible, and engaging web experiences. CTTO ©
-		<a
-			class="black-magic"
-			href="https://heyblackmagic.com"
-			target="_blank"
-			rel="noopener noreferrer">Black Magic</a
-		>
-	</p>
+	<div class="inner">
+		<h2><span class="icon">✎</span>Design UX/UI Projects</h2>
+
+		<div class="rail" aria-label="Design UX/UI case studies" use:reveal={{ delay: 160 }}>
+			{#each uxCaseStudies as study}
+				<ProjectCard
+					title={study.title}
+					link={`/ux/${study.slug}`}
+					category={study.category}
+					image={study.image}
+					accent={study.accent}
+					external={false}
+					cta="View case study"
+				/>
+			{/each}
+		</div>
+
+		<p class="caption">
+			Case studies in research, information architecture, visual systems, and measurable outcomes.
+		</p>
+	</div>
 </div>
 
 <style>
 	.work {
 		padding: clamp(4rem, 9vw, 7rem) 0 clamp(4rem, 9vw, 6.4rem);
+		display: flex;
+		flex-direction: column;
+		gap: clamp(3.5rem, 8vw, 6.5rem);
 	}
 
 	h2 {
-		margin: 0 0 clamp(4rem, 9vw, 6.4rem) clamp(1.25rem, 4vw, 3rem);
+		margin: 0 0 clamp(2.4rem, 6vw, 4.2rem) clamp(1.25rem, 4vw, 3rem);
 		font-size: clamp(1rem, 2.4vw, 1.45rem);
 		font-weight: 400;
 		letter-spacing: 0.08em;
@@ -150,5 +179,10 @@
 	a.black-magic:focus-visible::after {
 		opacity: 1;
 		transform: scaleX(1);
+	}
+	.icon {
+		font-size: 2rem;
+		line-height: 1;
+		margin-right: 0.5rem;
 	}
 </style>

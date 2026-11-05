@@ -4,7 +4,7 @@
 			class="black-magic"
 			href="/style-guide"
 			aria-label="Link to design system style guide">the making</a
-		> · No animals were harmed in the making of this site.
+		><br /> · No animals were harmed in the making of this site.
 	</p>
 </footer>
 

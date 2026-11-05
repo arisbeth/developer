@@ -1,19 +1,27 @@
 <script lang="ts">
+	import { page } from '$app/state';
 	import { onMount } from 'svelte';
 	import { activeSection } from '$lib/stores/navigation';
 
 	const navItems = [
-		{ label: 'welcome :)', href: '#welcome' },
-		{ label: 'about', href: '#about' },
-		{ label: 'skills', href: '#skills' },
-		{ label: 'work', href: '#work' },
-		{ label: 'reach out', href: '#contact' }
+		{ label: 'welcome :)', href: '/#welcome', id: 'welcome' },
+		{ label: 'about', href: '/#about', id: 'about' },
+		{ label: 'skills', href: '/#skills', id: 'skills' },
+		{ label: 'work', href: '/#work', id: 'work' },
+		{ label: 'reach out', href: '/#contact', id: 'contact' }
 	];
 
 	let isHidden = $state(false);
 	let isScrolled = $state(false);
 	let mobileOpen = $state(false);
 	let currentSection = $state('welcome');
+
+	$effect(() => {
+		if (page.url.pathname.startsWith('/ux')) {
+			currentSection = 'work';
+			activeSection.set('work');
+		}
+	});
 
 	function openMenu() {
 		mobileOpen = true;
@@ -75,8 +83,8 @@
 			}
 		);
 
-		navItems.forEach(({ href }) => {
-			const section = document.querySelector(href);
+		navItems.forEach(({ id }) => {
+			const section = document.getElementById(id);
 
 			if (section) observer.observe(section);
 		});
@@ -113,8 +121,8 @@
 			{#each navItems as item}
 				<a
 					href={item.href}
-					class:active={currentSection === item.href.slice(1)}
-					aria-current={currentSection === item.href.slice(1) ? 'page' : undefined}
+					class:active={currentSection === item.id}
+					aria-current={currentSection === item.id ? 'page' : undefined}
 					onclick={() => {
 						isHidden = false;
 					}}
@@ -163,7 +171,7 @@
 		{#each navItems as item, index}
 			<a
 				href={item.href}
-				class:active={currentSection === item.href.slice(1)}
+				class:active={currentSection === item.id}
 				style={`--delay:${index * 90}ms`}
 				onclick={closeMenu}
 			>

@@ -25,7 +25,7 @@
 	<div class="name-card" use:parallax={{ speed: -0.2 }}>
 		<span class="p">&gt;_</span>
 		<h2>arisbeth</h2>
-		<span>Web Developer & UI Designer</span>
+		<span>Web Developer & UI/UX Designer</span>
 	</div>
 </div>
 
@@ -40,10 +40,10 @@
 <div class="summary" use:reveal>
 	<h3>Professional Summary</h3>
 	<p>
-		Frontend Web Developer and UI Designer with experience building responsive, CMS-driven websites
-		and digital experiences for editorial, cultural and commercial projects. Skilled in frontend
-		architecture, CMS integration and scalable UI implementation using SvelteKit, Craft CMS,
-		WordPress, A11y and modern development workflows.
+		Frontend Web Developer and UI/UX Designer with experience building responsive, CMS-driven
+		websites and digital experiences for editorial, cultural and commercial projects. Skilled in
+		frontend architecture, CMS integration and scalable UI/UX implementation using design tools and
+		modern development workflows.
 	</p>
 	<nav class="socials" aria-label="Social media">
 		{#each socialLinks as social}

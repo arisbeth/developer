@@ -5,7 +5,7 @@
   <h3>Frontend Web Developer & UI/UX Designer</h3>
   
   <p>I'm dedicated to building efficient, accessible, and user-centric digital experiences.</p>
-  <p>Responsive CMS-driven websites and digital experiences for editorial, cultural and commercial projects. Skilled in frontend architecture, CMS integration and scalable UI implementation with modern development workflows.</p>
+  <p>Responsive CMS-driven websites and digital experiences for editorial, cultural and commercial projects. Skilled in frontend architecture, CMS integration and scalable UI/UX implementation with modern development workflows.</p>
   
   <!-- Social Media Links -->
   <p>
