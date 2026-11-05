@@ -74,7 +74,7 @@
 		</div>
 
 		<p class="caption">
-			Development of CMS-based websites <br />
+			Development and building responsive, accessible and scalable websites<br />
 			<!-- Crafting responsive, accessible, and engaging web experiences. --> CTTO ©
 			<a
 				class="black-magic"
