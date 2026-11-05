@@ -1,10 +1,10 @@
 <footer>
 	<p>
-		Arisbeth Portfolio · Be art even trapped in <a
+		Arisbeth Portfolio · No animals were harmed in <a
 			class="black-magic"
 			href="/style-guide"
 			aria-label="Link to design system style guide">the making</a
-		><br /> · No animals were harmed in the making of this site.
+		> of this site.
 	</p>
 </footer>
 
