@@ -11,7 +11,7 @@
 		},
 		{
 			label: 'Curriculum Vitae',
-			href: '/CV_Arisbeth_EN.pdf',
+			href: '/CV_Arisbeth-EN.pdf',
 			path: 'M6 2.5h6l4 4v11H6Zm6 0v4h4M8.5 10.5h5M8.5 13h5M8.5 15.5h3'
 		}
 	];

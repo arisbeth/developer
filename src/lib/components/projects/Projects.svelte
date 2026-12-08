@@ -86,6 +86,7 @@
 	</div>
 
 	<div class="inner">
+		<hr />
 		<h2><span class="icon">✎</span>Design UX/UI Projects</h2>
 
 		<div class="rail" aria-label="Design UX/UI case studies" use:reveal={{ delay: 160 }}>
@@ -121,6 +122,12 @@
 		font-size: clamp(1rem, 2.4vw, 1.45rem);
 		font-weight: 400;
 		letter-spacing: 0.08em;
+	}
+	hr {
+		color: #f0a5d8;
+		max-width: 50vw;
+		margin: 0 auto;
+		margin-bottom: clamp(2.4rem, 6vw, 4.2rem);
 	}
 
 	.rail {
@@ -181,7 +188,7 @@
 		transform: scaleX(1);
 	}
 	.icon {
-		font-size: 2rem;
+		font-size: 1.5rem;
 		line-height: 1;
 		margin-right: 0.5rem;
 	}
